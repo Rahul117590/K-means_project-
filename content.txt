@@ -1,0 +1,5 @@
+1. intilize a new git repo in the file 
+2. make clone of that repo of your data 
+3. initilize the data into your jupyter notbook envirmonent
+4.load the data that name is Mall_Customers.csv by using the pandas 
+5. check the data size and what is the about the data like that
